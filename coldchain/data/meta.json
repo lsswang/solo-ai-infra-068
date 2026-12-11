@@ -1,0 +1,18 @@
+{
+  "initial": 220000,
+  "final": 232000,
+  "rounds": 8,
+  "ops": {
+    "ins": 14800,
+    "del": 2800,
+    "upd": 4801
+  },
+  "queries": 16000,
+  "tie_cluster": {
+    "prefix": "CH-DAIR-0001",
+    "weight": 9000000000000000000,
+    "size": 40
+  },
+  "top_after_round3": 9223372036854775600,
+  "ic_zone_retired": true
+}
